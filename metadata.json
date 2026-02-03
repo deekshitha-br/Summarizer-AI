@@ -1,0 +1,8 @@
+{
+  "name": "Copy of YouTube Video Summarizer & AI Doubt Bot",
+  "description": "A clean, minimal web application to summarize YouTube videos with custom length control and a context-aware chatbot for answering video-specific questions.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
